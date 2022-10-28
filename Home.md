@@ -30,9 +30,10 @@ MÓDULO II
   5 - Trabalhando com o MySql  
   6 - Implementando CRUD dos recursos da API  
   7 - Autenticando usuário na API  
-
-MÓDULO III
   8 - Testando a aplicação - Parte 1  
+
+MÓDULO III  
+  
   9 - Testando a aplicação - Parte 2  
   10 - Documentando um API  
   11 - Preparando o ambiente de Produção  
