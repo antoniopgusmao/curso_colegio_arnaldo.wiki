@@ -26,7 +26,8 @@ MÓDULO I
   3 - Gerando Modulos com NPM  
   4 - Construindo a API  
 
-MÓDULO II 
+MÓDULO II  
+
   5 - Trabalhando com o MySql  
   6 - Implementando CRUD dos recursos da API  
   7 - Autenticando usuário na API  
