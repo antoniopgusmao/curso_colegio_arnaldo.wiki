@@ -1,4 +1,10 @@
-Construindo API Rest com NodeJS, Banco de dados MySql
+Construindo API Rest com NodeJS, Banco de dados MySql  
+
+Sobre mim  
+
+Sou desenvolvedor Sênior Full Stack com forte experiência no domínio nesse mundo que se renova a cada dia: Java, Spring Boot, NodeJs, Pytrhon, JavaScript, Pytorch, Go, AWS, Google Cloud, Scrum, TDD.   
+
+Bacharel em Sistemas de Informação pela Faculdade Anhanguera Educacional, Pós Graduação em Gestão da Tecnologia da informação pela Unopar, atuante na politica e família em meu tempo livre, apaixonado por programação e Inteligência Artificial, gosto de compartilhar conhecimentos, experimentar novas tecnologias, curto música arriscando no violão.  
 
 1 - Introdução ao Node JS  
 2 - Configuração do Ambiente  
