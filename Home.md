@@ -17,6 +17,10 @@ Bacharel em Sistemas de Informação pela Faculdade Anhanguera Educacional, Pós
 
 **Carga Horária:** 40 horas-aula  
 
+Desafios na área de programação:
+
+
+
 Conteúdo Programático
 
 MÓDULO I 
